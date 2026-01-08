@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        background-color: rgb(249, 249, 154);
+      }
+      #value {
+        display: block;
+        text-align: center;
+        font-size: 80px;
+        color: rgb(147, 78, 89);
+      }
+      button {
+        background-color: greenyellow;
+        color: rgb(18, 48, 18);
+        font-weight: bolder;
+        border-radius: 6px;
+        transition: background-color 0.25s;
+      }
+      button:hover {
+        background-color: rgb(75, 99, 38);
+      }
+      #btncontainer {
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <label id="value">0</label>
+    <div id="btncontainer">
+      <button id="decrease">decrease</button>
+      <button id="reset">reset</button>
+      <button id="increase">increase</button>
+    </div>
+
+    <script src="./counter.js"></script>
+  </body>
+</html>
